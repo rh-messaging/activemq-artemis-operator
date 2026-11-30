@@ -6919,7 +6919,7 @@ spec:
                       fieldPath: metadata.annotations['olm.targetNamespaces']
                 - name: ENABLE_WEBHOOKS
                   value: "false"
-                image: registry.redhat.io/amq8/amq-broker-rhel9-operator@sha256:61a1bded4caec18f05840b90424d53b36295289b068656d731cdf6448fc1ac79
+                image: registry.redhat.io/amq8/amq-broker-rhel9-operator@sha256:ed3462f5980d8c377d60e7e39d23350ab57e090020fca605f7f2f6b7f29a6016
                 livenessProbe:
                   httpGet:
                     path: /healthz
