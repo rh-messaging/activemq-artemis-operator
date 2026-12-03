@@ -38,17 +38,17 @@ spec:
         - /home/amq-broker-operator/bin/entrypoint
         env:
         - name: RELATED_IMAGE_BROKER_INIT_800
-          value: registry.redhat.io/amq8/amq-broker-init-rhel9@sha256:10b224dfcd78e54529a84829b891af61ee5a87ef3c5d6e81eb39e66564b51b7b
+          value: registry.redhat.io/amq8/amq-broker-init-rhel9@sha256:72eea1635ba9d1d5cbb85e15509fd4febec842f7d369c154c488d179655df4f0
         - name: RELATED_IMAGE_BROKER_KUBERNETES_800
-          value: registry.redhat.io/amq8/amq-broker-rhel9@sha256:f214407aa27b8c5c359ae0f4294368cba8fbf130357bbf051615f08805d15bc3
+          value: registry.redhat.io/amq8/amq-broker-rhel9@sha256:7078632afa28c8da46dd0363fc9c7f720bdab3ee7fd9a6d81f82b58a82c54e73
         - name: RELATED_IMAGE_BROKER_INIT_800_ppc64le
-          value: registry.redhat.io/amq8/amq-broker-init-rhel9@sha256:10b224dfcd78e54529a84829b891af61ee5a87ef3c5d6e81eb39e66564b51b7b
+          value: registry.redhat.io/amq8/amq-broker-init-rhel9@sha256:72eea1635ba9d1d5cbb85e15509fd4febec842f7d369c154c488d179655df4f0
         - name: RELATED_IMAGE_BROKER_KUBERNETES_800_ppc64le
-          value: registry.redhat.io/amq8/amq-broker-rhel9@sha256:f214407aa27b8c5c359ae0f4294368cba8fbf130357bbf051615f08805d15bc3
+          value: registry.redhat.io/amq8/amq-broker-rhel9@sha256:7078632afa28c8da46dd0363fc9c7f720bdab3ee7fd9a6d81f82b58a82c54e73
         - name: RELATED_IMAGE_BROKER_INIT_800_s390x
-          value: registry.redhat.io/amq8/amq-broker-init-rhel9@sha256:10b224dfcd78e54529a84829b891af61ee5a87ef3c5d6e81eb39e66564b51b7b
+          value: registry.redhat.io/amq8/amq-broker-init-rhel9@sha256:72eea1635ba9d1d5cbb85e15509fd4febec842f7d369c154c488d179655df4f0
         - name: RELATED_IMAGE_BROKER_KUBERNETES_800_s390x
-          value: registry.redhat.io/amq8/amq-broker-rhel9@sha256:f214407aa27b8c5c359ae0f4294368cba8fbf130357bbf051615f08805d15bc3
+          value: registry.redhat.io/amq8/amq-broker-rhel9@sha256:7078632afa28c8da46dd0363fc9c7f720bdab3ee7fd9a6d81f82b58a82c54e73
         - name: OPERATOR_NAME
           valueFrom:
             fieldRef:
