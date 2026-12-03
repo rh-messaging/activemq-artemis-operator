@@ -20607,7 +20607,7 @@ spec:
           value: ''
         - name: ENABLE_WEBHOOKS
           value: "false"
-        image: registry.redhat.io/amq8/amq-broker-rhel9-operator@sha256:cdc90e9f27fc198da4946870a63b82ee7142da42897352f46f67f0c73f813ab5
+        image: registry.redhat.io/amq8/amq-broker-rhel9-operator@sha256:5e48ca6336f117651ebf92bd21dd5137774abbdf812f2f965a760aae401f8cf4
         livenessProbe:
           httpGet:
             path: /healthz
