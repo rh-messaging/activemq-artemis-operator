@@ -9418,17 +9418,17 @@ spec:
         - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Kubernetes_7135_s390x
           value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:f65d7fff81e13e3dbb7cf69fa86ea6b60078f8957f37d9e803b1a366f85e32a9
         - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Init_7141
-          value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:8bded241f7d5a9c7fdb4677dc2c705e3197d309ede1b5eb289075e5746499406
+          value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:5d80b0c14e90486ea10103a8cd987e43d3ece99f8f14cd73240131e6bd2dfeaa
         - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Kubernetes_7141
-          value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:df07024fd945b7a633b8c6a4a5aff26a40ead0178ad813b48b2c3500f93d8643
+          value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:46b7bb2fbc1a8246a3360904b2962914bdc81cd294b8b831a82758bc01f2ff4f
         - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Init_7141_ppc64le
-          value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:8bded241f7d5a9c7fdb4677dc2c705e3197d309ede1b5eb289075e5746499406
+          value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:5d80b0c14e90486ea10103a8cd987e43d3ece99f8f14cd73240131e6bd2dfeaa
         - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Kubernetes_7141_ppc64le
-          value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:df07024fd945b7a633b8c6a4a5aff26a40ead0178ad813b48b2c3500f93d8643
+          value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:46b7bb2fbc1a8246a3360904b2962914bdc81cd294b8b831a82758bc01f2ff4f
         - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Init_7141_s390x
-          value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:8bded241f7d5a9c7fdb4677dc2c705e3197d309ede1b5eb289075e5746499406
+          value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:5d80b0c14e90486ea10103a8cd987e43d3ece99f8f14cd73240131e6bd2dfeaa
         - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Kubernetes_7141_s390x
-          value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:df07024fd945b7a633b8c6a4a5aff26a40ead0178ad813b48b2c3500f93d8643
+          value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:46b7bb2fbc1a8246a3360904b2962914bdc81cd294b8b831a82758bc01f2ff4f
         - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Init_7136
           value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:0e5df554fbd459939f6cf4c1c1b75c1c92bb495cefca061b6f8010affbece5d6
         - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Kubernetes_7136
