@@ -279,7 +279,7 @@ spec:
               fieldPath: metadata.namespace
         - name: ENABLE_WEBHOOKS
           value: "false"
-        image: registry.redhat.io/amq7/amq-broker-rhel9-operator@sha256:e07c45cab9c04f980a365705c9e2c713caf7dd5670248e7c05df5eeda2982cdf
+        image: registry.redhat.io/amq7/amq-broker-rhel9-operator@sha256:1c76bb767aa78bf4ea9a0fbf95eea4012487828045ded6dc34933e58f7a8b66d
         livenessProbe:
           httpGet:
             path: /healthz
