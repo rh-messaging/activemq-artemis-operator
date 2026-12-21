@@ -5824,6 +5824,18 @@ spec:
                   value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:3f8a7c1b847669ce7296c13afed6e6c6c52058051b1f2ebec0b566de27ae3d53
                 - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Kubernetes_7142_s390x
                   value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:4899f58fa1026c258fccb0f23cbc9d8394cae46f309848726ee314190de16257
+                - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Init_7137
+                  value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:8ab9e74d4949b672e8e397bbe54385c6c228d29139c3f7e31205ff45028bf772
+                - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Kubernetes_7137
+                  value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:179241bbbe1966c81240208e051e630017fd1168b981b5b0c2a6b007c6ae66a3
+                - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Init_7137_ppc64le
+                  value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:8ab9e74d4949b672e8e397bbe54385c6c228d29139c3f7e31205ff45028bf772
+                - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Kubernetes_7137_ppc64le
+                  value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:179241bbbe1966c81240208e051e630017fd1168b981b5b0c2a6b007c6ae66a3
+                - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Init_7137_s390x
+                  value: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:8ab9e74d4949b672e8e397bbe54385c6c228d29139c3f7e31205ff45028bf772
+                - name: RELATED_IMAGE_ActiveMQ_Artemis_Broker_Kubernetes_7137_s390x
+                  value: registry.redhat.io/amq7/amq-broker-rhel9@sha256:179241bbbe1966c81240208e051e630017fd1168b981b5b0c2a6b007c6ae66a3
                 - name: OPERATOR_NAME
                   valueFrom:
                     fieldRef:
@@ -6145,6 +6157,10 @@ spec:
   - image: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:3f8a7c1b847669ce7296c13afed6e6c6c52058051b1f2ebec0b566de27ae3d53
     name: ""
   - image: registry.redhat.io/amq7/amq-broker-rhel9@sha256:4899f58fa1026c258fccb0f23cbc9d8394cae46f309848726ee314190de16257
+    name: ""
+  - image: registry.redhat.io/amq7/amq-broker-init-rhel9@sha256:8ab9e74d4949b672e8e397bbe54385c6c228d29139c3f7e31205ff45028bf772
+    name: ""
+  - image: registry.redhat.io/amq7/amq-broker-rhel9@sha256:179241bbbe1966c81240208e051e630017fd1168b981b5b0c2a6b007c6ae66a3
     name: ""
   replaces: amq-broker-operator.v7.14.1-opr-1
   version: 7.14.2-opr-1

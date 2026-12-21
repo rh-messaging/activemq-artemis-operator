@@ -98,6 +98,7 @@ var FullVersionFromCompactVersion map[string]string = map[string]string{
 	"7141": "7.14.1",
 	"7136": "7.13.6",
 	"7142": "7.14.2",
+	"7137": "7.13.7",
 }
 
 // The yacfg profile to use for a given full version of broker
@@ -120,6 +121,7 @@ var YacfgProfileVersionFromFullVersion map[string]string = map[string]string{
 	"7.14.1": "7.10.0",
 	"7.13.6": "7.10.0",
 	"7.14.2": "7.10.0",
+	"7.13.7": "7.10.0",
 }
 
 var YacfgProfileName string = "amq_broker"
@@ -144,6 +146,7 @@ var SupportedActiveMQArtemisVersions = []string{
 	"7.14.1",
 	"7.13.6",
 	"7.14.2",
+	"7.13.7",
 }
 
 var ActiveMQArtemisVersionfromFullVersion map[string]string = map[string]string{
@@ -165,6 +168,7 @@ var ActiveMQArtemisVersionfromFullVersion map[string]string = map[string]string{
 	"7.14.1": "2.53.0.redhat-00008",
 	"7.13.6": "2.40.0.redhat-00024",
 	"7.14.2": "2.53.0.redhat-00010",
+	"7.13.7": "2.40.0.redhat-00025",
 }
 
 func CompactActiveMQArtemisVersion(version string) string {
