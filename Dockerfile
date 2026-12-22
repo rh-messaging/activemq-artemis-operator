@@ -44,7 +44,7 @@ RUN CGO_ENABLED=1 GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH} go build -a -ldfl
 # This OSBS Base Image is designed and engineered to be the base layer for
 # Red Hat products. This base image is only supported for approved Red Hat
 # products. This image is maintained by Red Hat and updated regularly.
-FROM registry.redhat.io/ubi9/ubi-minimal@sha256:47b58c9be571650bbf7007cd1a8249889cf72c0bfc2b01e62256284911d9d986 as base-env
+FROM registry.redhat.io/ubi9/ubi-minimal@sha256:86638b0af48c43458a1f8ea850d0847137359b95d0db1615672affd49bf4e88b as base-env
 
 ENV BROKER_NAME=amq-broker
 ENV USER_UID=1000
